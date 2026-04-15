@@ -1,0 +1,22 @@
+Keywords: AGENT, AI, future, capabilities
+
+Introduction:
+- Definition of Agentic AI - Artificial Intelligence that operates in the context of human agency. 
+- Importance of understanding this concept for AI development and its potential impact on society.
+
+Section 1: The History of Agent-Based AI.
+- Brief history of how agent-based systems have evolved over time from early work by von Neumann to modern developments like DeepMind's AlphaGo.
+
+Section 2: What is an Agentic AI?
+- Definition of agentic AI - Artificial Intelligence that operates in the context of human agency. 
+- Key characteristics and differences between non-agentic (human-driven) AI systems versus agentic AI.
+  
+Section 3: The Future of AGENT-based AI.
+- Overview of current research and development trends within the field, including advancements like reinforcement learning and machine learning algorithms for more complex decision-making tasks.
+
+Section 4: Potential Capabilities of Agentic AI.
+- Discussion on how agentic AI can potentially enhance human capabilities in various fields such as healthcare, education, transportation, etc. 
+- Highlighting potential ethical concerns related to AGENT-based AI systems that could impact society negatively if not developed responsibly and ethically.
+
+Conclusion:
+- Recapitulation of

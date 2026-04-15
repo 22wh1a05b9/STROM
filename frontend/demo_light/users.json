@@ -1,0 +1,22 @@
+{
+    "admin": {
+        "password": "",
+        "role": "admin"
+    },
+    "Medha": {
+        "password": "b80e37a9ca80f49d94c72092b63a3bb39ac496616287dbfe7d9e304cd608c416",
+        "role": "user"
+    },
+    "Medha_Reddy": {
+        "password": "d500960729e17a10a4c11a88bb34bce7d20633d3c71fa66b540ae7e80e8f8436",
+        "role": "user"
+    },
+    "Medhareddy": {
+        "password": "1dfa85c8c0e165e5f13dd663347a99d14bb7f1ff73a631b92f0c79133a67b733",
+        "role": "user"
+    },
+    "Shynitha": {
+        "password": "22fb78698cce05deb19dc5d6c55751ecbfc2e2cef98fa5cd4a69f3b98cfb2b13",
+        "role": "user"
+    }
+}

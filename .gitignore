@@ -25,3 +25,11 @@ secrets.toml
 */assertion.log
 *results/
 .venv/
+
+venv/
+venv310/
+__pycache__/
+*.pyc
+.env
+*.db
+models/

@@ -1,0 +1,8 @@
+Introduction:
+Round-robin scheduling is an algorithm used in computer networks to distribute tasks among multiple processors or servers. It ensures that each processor gets equal time for processing the workload, regardless of its size or speed. This method helps in maintaining a high level of system efficiency by avoiding any single process monopolizing all available resources.
+Processors:
+In round-robin scheduling, each processor is assigned an equal share of CPU cycles to execute tasks until it finishes them. The order in which processors are scheduled depends on their arrival time and the remaining processing capacity of other processors. This ensures that no processor gets more than its fair share of work, even if some processes have a longer execution time.
+Task scheduling:
+Round-robin scheduling is often used for task-based systems where each process has a specific set of tasks to perform. In this case, all tasks are scheduled in the same order as they arrive at the system and processed by different processors until completion or failure.
+Performance benefits:
+The main advantage of round-robin scheduling is that it ensures fairness among processes regardless of their size or speed. This means that no process gets more than its fair share of CPU cycles, even if some have a longer execution time. Additionally, this method helps in maintaining system stability by avoiding
